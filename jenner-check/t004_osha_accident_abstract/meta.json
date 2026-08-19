@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_osha_accident_abstract",
+  "source_file": "SAS/osha_accident_abstract_sas.sas",
+  "source_blob_sha": "7cb66bde30fea3a810dc6c5d8e3a70f569d4779e",
+  "source_commit": "ddcc1c32fab05c755c42622b4c42dbe857a665e8",
+  "notes": "Imports the OSHA accident-narrative layout, the smallest of the ten templates (3 columns: summary_nr, line_nr, free-text abstract_text). Original reads osha_accident_abstract.csv via &location/INFILE; this bundle replaces that with 10 inline DATALINES rows of synthetic multi-line accident narratives (comma-delimited variant the script documents) and adds a PROC PRINT + PROC SORT to exercise ordering by summary_nr/line_nr. All LENGTH/FORMAT/INFORMAT/LABEL/INPUT statements are unmodified from the source."
+}

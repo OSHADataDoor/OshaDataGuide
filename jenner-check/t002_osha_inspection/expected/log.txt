@@ -1,0 +1,15 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA WORK.osha_inspection
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote WORK.osha_inspection (10 rows, 46 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=WORK.osha_inspection
+
+NOTE: PROC PRINT completed: 10 observations printed, 7 variables
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

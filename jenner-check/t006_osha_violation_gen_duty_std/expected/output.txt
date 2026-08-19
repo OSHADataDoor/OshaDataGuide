@@ -1,0 +1,24 @@
+                            OSHA Violation Gen Duty Std import (Jenner compatibility bundle)
+
+  Obs  Activity NR  Citation ID  Line NR                                                                         Line Text
+    1       900003  C003001            1  The employer did not furnish employment free from recognized hazards
+    2       900003  C003001            2  that were causing or likely to cause death or serious physical harm.
+    3       900003  C003001            3  Employees handling benzene were not provided adequate ventilation.
+    4       900007  C007001            1  The employer failed to develop and implement adequate written
+    5       900007  C007001            2  procedures for process safety management of highly hazardous
+    6       900007  C007001            3  chemicals as required under the General Duty Clause.
+    7       900012  C012001            1  Employees working near unguarded rotating machinery parts were
+    8       900012  C012001            2  exposed to a recognized amputation hazard during normal operation.
+
+                                  OSHA Violation Gen Duty Std: sorted narrative lines
+
+  Obs  Activity NR  Citation ID  Line NR                                                                         Line Text
+    1       900003  C003001            1  The employer did not furnish employment free from recognized hazards
+    2       900003  C003001            2  that were causing or likely to cause death or serious physical harm.
+    3       900003  C003001            3  Employees handling benzene were not provided adequate ventilation.
+    4       900007  C007001            1  The employer failed to develop and implement adequate written
+    5       900007  C007001            2  procedures for process safety management of highly hazardous
+    6       900007  C007001            3  chemicals as required under the General Duty Clause.
+    7       900012  C012001            1  Employees working near unguarded rotating machinery parts were
+    8       900012  C012001            2  exposed to a recognized amputation hazard during normal operation.
+

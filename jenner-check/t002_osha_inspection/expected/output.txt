@@ -1,0 +1,29 @@
+                                  OSHA Inspection import (Jenner compatibility bundle)
+
+  Obs  Activity NR                                                                                    Establishment Name                       Site City          Site State  Inspection Type   Open Date  Case Closed Date
+    1       900001  Acme Steel Fabrication                                                                                Springfield                     IL                  A                2015-03-02        2015-03-25
+    2       900002  Lonestar Roofing Co                                                                                   Austin                          TX                  B                2015-04-11        2015-05-02
+    3       900003  Buckeye Chemical Plant                                                                                Columbus                        OH                  A                2015-05-19        2015-06-15
+    4       900004  Empire Electrical Contractors                                                                         Albany                          NY                  A                2015-06-08        2015-06-28
+    5       900005  Keystone Trenching LLC                                                                                Pittsburgh                      PA                  A                2015-07-14        2015-08-05
+    6       900006  Prairie Forklift Services                                                                             Peoria                          IL                  B                2015-08-22        2015-09-08
+    7       900007  Bayou Petrochemical Works                                                                             Baton Rouge                     LA                  A                2015-09-30        2015-10-25
+    8       900008  Sunshine Roof & Deck                                                                                  Orlando                         FL                  B                2015-10-12        2015-11-02
+    9       900009  Cascade Crane & Rigging                                                                               Seattle                         WA                  A                2015-11-05        2015-11-24
+   10       900010  Great Lakes Welding Inc                                                                               Detroit                         MI                  B                2015-12-01        2015-12-19
+
+                                 OSHA Inspection: insp_type and owner_type distribution
+
+                                                   The FREQ Procedure
+
+                                             Cumulative    Cumulative
+Inspection Type    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------
+A                          6     60.00            6        60.00
+B                          4     40.00           10       100.00
+
+                                        Cumulative    Cumulative
+Owner Type    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+A                     2     20.00            2        20.00
+B                     8     80.00           10       100.00

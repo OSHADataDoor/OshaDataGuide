@@ -1,0 +1,21 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA WORK.osha_accident_abstract
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote WORK.osha_accident_abstract (10 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=WORK.osha_accident_abstract
+
+NOTE: PROC PRINT completed: 10 observations printed, 3 variables
+NOTE: PROC SORT data=WORK.osha_accident_abstract
+
+NOTE: Read 10 rows from WORK.osha_accident_abstract.
+NOTE: Wrote WORK.abstract_sorted (10 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=WORK.abstract_sorted
+
+NOTE: PROC PRINT completed: 10 observations printed, 3 variables

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_osha_accident",
+  "source_file": "SAS/osha_accident_sas.sas",
+  "source_blob_sha": "d86c61889b368574d8d4594821df62ef28ba2587",
+  "source_commit": "ddcc1c32fab05c755c42622b4c42dbe857a665e8",
+  "notes": "Imports the OSHA accident-summary layout (DATETIME18./ANYDTDTM19. event_date, 15 columns). Original reads osha_accident.csv via &location/INFILE; this bundle replaces that with 12 inline DATALINES rows (comma-delimited variant the script itself documents) and adds a PROC PRINT + PROC FREQ to exercise the imported data. All LENGTH/FORMAT/INFORMAT/LABEL/INPUT statements are unmodified from the source."
+}

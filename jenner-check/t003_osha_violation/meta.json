@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_osha_violation",
+  "source_file": "SAS/osha_violation_sas.sas",
+  "source_blob_sha": "0214567c49ae7c0ca5384704b123763b5bcb358d",
+  "source_commit": "ddcc1c32fab05c755c42622b4c42dbe857a665e8",
+  "notes": "Imports the OSHA citation/violation layout, including COMMA10. currency informats for current_penalty/initial_penalty/fta_penalty and YYMMDD10. dates. Original reads osha_violation.csv via &location/INFILE; this bundle replaces that with 10 inline DATALINES rows of synthetic citations (comma-delimited variant the script documents) and adds a PROC PRINT + PROC MEANS to sum/average the penalty fields. All LENGTH/FORMAT/INFORMAT/LABEL/INPUT statements are unmodified from the source."
+}

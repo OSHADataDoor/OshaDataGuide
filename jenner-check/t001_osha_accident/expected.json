@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-19T05:46:41Z",
+  "_captured_run_id": "r_c70f30709ba047408e76f2ed1b155d3f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote WORK.osha_accident (12 rows, 15 columns).",
+    "NOTE: PROC PRINT completed: 12 observations printed, 15 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
