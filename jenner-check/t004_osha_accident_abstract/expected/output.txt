@@ -1,0 +1,28 @@
+                              OSHA Accident Abstract import (Jenner compatibility bundle)
+
+  Obs  Summary NR  Line NR                                                                     Abstract text
+    1      100001        1  Employee #1 was installing roof sheathing on new construction when
+    2      100001        2  he lost his balance and fell approximately 14 feet to the ground.
+    3      100002        1  Employee #1 was struck by a section of steel pipe that fell from a
+    4      100002        2  forklift being operated nearby. Employee sustained head injury.
+    5      100003        1  Employee #1 reached into an unguarded conveyor to clear a jam and
+    6      100003        2  his glove was caught, pulling his hand into the machine.
+    7      100004        1  Employee #1 was performing electrical repairs on an energized panel
+    8      100004        2  without lockout/tagout and received an electrical shock.
+    9      100005        1  Employee #1 was working in a 12-foot trench that had not been
+   10      100005        2  shored when the trench wall collapsed, burying him to the chest.
+
+                                  OSHA Accident Abstract: sorted by summary_nr/line_nr
+
+  Obs  Summary NR  Line NR                                                                     Abstract text
+    1      100001        1  Employee #1 was installing roof sheathing on new construction when
+    2      100001        2  he lost his balance and fell approximately 14 feet to the ground.
+    3      100002        1  Employee #1 was struck by a section of steel pipe that fell from a
+    4      100002        2  forklift being operated nearby. Employee sustained head injury.
+    5      100003        1  Employee #1 reached into an unguarded conveyor to clear a jam and
+    6      100003        2  his glove was caught, pulling his hand into the machine.
+    7      100004        1  Employee #1 was performing electrical repairs on an energized panel
+    8      100004        2  without lockout/tagout and received an electrical shock.
+    9      100005        1  Employee #1 was working in a 12-foot trench that had not been
+   10      100005        2  shored when the trench wall collapsed, burying him to the chest.
+

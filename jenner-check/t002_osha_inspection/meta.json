@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_osha_inspection",
+  "source_file": "SAS/osha_inspection_sas.sas",
+  "source_blob_sha": "e148ceb687ae50dbaa42d6aa0190cb1e688cefbb",
+  "source_commit": "ddcc1c32fab05c755c42622b4c42dbe857a665e8",
+  "notes": "Imports the OSHA establishment-inspection layout, the widest of the ten templates (46 columns, YYMMDD10. dates for open/close/case-mod). Original reads osha_inspection.csv via &location/INFILE; this bundle replaces that with 10 inline DATALINES rows for synthetic establishments (comma-delimited variant the script documents) and adds a PROC PRINT + PROC FREQ. All LENGTH/FORMAT/INFORMAT/LABEL/INPUT statements are unmodified from the source."
+}

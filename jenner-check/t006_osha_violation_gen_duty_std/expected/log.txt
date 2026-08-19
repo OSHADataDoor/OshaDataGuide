@@ -1,0 +1,21 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA WORK.osha_violation_gen_duty_std
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote WORK.osha_violation_gen_duty_std (8 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=WORK.osha_violation_gen_duty_std
+
+NOTE: PROC PRINT completed: 8 observations printed, 4 variables
+NOTE: PROC SORT data=WORK.osha_violation_gen_duty_std
+
+NOTE: Read 8 rows from WORK.osha_violation_gen_duty_std.
+NOTE: Wrote WORK.gds_sorted (8 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=WORK.gds_sorted
+
+NOTE: PROC PRINT completed: 8 observations printed, 4 variables

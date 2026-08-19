@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_osha_related_activity",
+  "source_file": "SAS/osha_related_activity_sas.sas",
+  "source_blob_sha": "be8fd3fd12d0651b04b85e506e83f9d02a7cc2b9",
+  "source_commit": "ddcc1c32fab05c755c42622b4c42dbe857a665e8",
+  "notes": "Imports the OSHA related-activity cross-reference layout (5 columns, all short char/numeric fields, no dates). Original reads osha_related_activity.csv via &location/INFILE; this bundle replaces that with 10 inline DATALINES rows of synthetic related/child-activity links (comma-delimited variant the script documents) and adds a PROC PRINT + PROC FREQ. All LENGTH/FORMAT/INFORMAT/LABEL/INPUT statements are unmodified from the source."
+}

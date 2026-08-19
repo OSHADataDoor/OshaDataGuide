@@ -1,0 +1,35 @@
+                               OSHA Related Activity import (Jenner compatibility bundle)
+
+  Obs  Activity NR  Related Activity Type  Related Activity NR  Related Activity Safety  Related Activitiy Health
+    1       900001  R                                   900002  Y                        N
+    2       900002  R                                   900001  Y                        N
+    3       900003  C                                   900004  N                        Y
+    4       900004  C                                   900003  N                        Y
+    5       900005  R                                   900006  Y                        N
+    6       900006  R                                   900005  Y                        N
+    7       900007  C                                        .  N                        Y
+    8       900008  R                                   900009  Y                        N
+    9       900009  R                                   900008  Y                        N
+   10       900010  C                                        .  N                        Y
+
+                                 OSHA Related Activity: type/safety/health distribution
+
+                                                   The FREQ Procedure
+
+                                                   Cumulative    Cumulative
+Related Activity Type    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------------
+C                                4     40.00            4        40.00
+R                                6     60.00           10       100.00
+
+                                                     Cumulative    Cumulative
+Related Activity Safety    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------------
+N                                  4     40.00            4        40.00
+Y                                  6     60.00           10       100.00
+
+                                                      Cumulative    Cumulative
+Related Activitiy Health    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------------------
+N                                   6     60.00            6        60.00
+Y                                   4     40.00           10       100.00

@@ -1,0 +1,24 @@
+                                  OSHA Violation import (Jenner compatibility bundle)
+
+  Obs  Activity NR  Citation ID                Standard  Violation Type  Current Penalty  Gravity
+    1       900001  C001001      1926.451(g)(1)          S                          5000        4
+    2       900001  C001002      1910.132(d)(1)          S                          1200        3
+    3       900002  C002001      1926.501(b)(13)         S                          3500        3
+    4       900003  C003001      1910.1200(h)(1)         H                          2800        2
+    5       900003  C003002      1910.134(e)(1)          H                          1000        2
+    6       900004  C004001      1926.416(a)(1)          S                          6300        4
+    7       900005  C005001      1926.652(a)(1)          S                          9400        4
+    8       900006  C006001      1910.178(l)(1)          S                          2100        2
+    9       900007  C007001      1910.119(d)(1)          H                         11700        5
+   10       900008  C008001      1926.451(g)(1)          S                          4200        3
+
+                                       OSHA Violation: penalty summary statistics
+
+                                                  The MEANS Procedure
+
+ Variable         Label                         Sum             Mean        N
+ ----------------------------------------------------------------------------
+ current_penalty  Current Penalty     47200.0000000     4720.0000000       10
+ initial_penalty  Initial Penalty     56600.0000000     5660.0000000       10
+ ----------------------------------------------------------------------------
+

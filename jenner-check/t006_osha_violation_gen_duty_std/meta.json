@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_osha_violation_gen_duty_std",
+  "source_file": "SAS/osha_violation_gen_duty_std_sas.sas",
+  "source_blob_sha": "488fc9076cb34b0b20c74e62302472a1adccabd4",
+  "source_commit": "ddcc1c32fab05c755c42622b4c42dbe857a665e8",
+  "notes": "Imports the OSHA General Duty Clause citation-text layout, notable for its LRECL=18933 sized to very long free-text line_text narratives. Original reads osha_violation_gen_duty_std.csv via &location/INFILE; this bundle replaces that with 8 inline DATALINES rows of synthetic multi-line citation text (comma-delimited variant the script documents) and adds a PROC PRINT + PROC SORT. All LENGTH/FORMAT/INFORMAT/LABEL/INPUT statements are unmodified from the source."
+}
